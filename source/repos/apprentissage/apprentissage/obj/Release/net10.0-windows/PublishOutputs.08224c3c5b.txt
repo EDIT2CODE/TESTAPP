@@ -1,0 +1,5 @@
+C:\Users\Ludo5\Desktop\MESAPP\apprentissage.exe
+C:\Users\Ludo5\Desktop\MESAPP\apprentissage.dll
+C:\Users\Ludo5\Desktop\MESAPP\apprentissage.deps.json
+C:\Users\Ludo5\Desktop\MESAPP\apprentissage.runtimeconfig.json
+C:\Users\Ludo5\Desktop\MESAPP\apprentissage.pdb

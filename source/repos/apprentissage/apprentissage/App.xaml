@@ -1,0 +1,18 @@
+﻿<Application x:Class="apprentissage.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:apprentissage"
+             xmlns:vm="clr-namespace:apprentissage.ViewModels"
+             xmlns:views="clr-namespace:apprentissage.Views">
+    <Application.Resources>
+        <DataTemplate DataType="{x:Type vm:AccueilViewModel}">
+            <views:AccueilView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:InfoViewModel}">
+            <views:InfoView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:ProfileViewModel}">
+            <views:ProfileView/>
+        </DataTemplate>
+    </Application.Resources>
+</Application>

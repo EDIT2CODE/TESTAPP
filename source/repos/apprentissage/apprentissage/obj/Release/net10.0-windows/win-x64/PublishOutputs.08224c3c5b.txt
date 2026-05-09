@@ -1,0 +1,7 @@
+C:\Users\Ludo5\Desktop\MESAPP\apprentissage.pdb
+C:\Users\Ludo5\Desktop\MESAPP\D3DCompiler_47_cor3.dll
+C:\Users\Ludo5\Desktop\MESAPP\PenImc_cor3.dll
+C:\Users\Ludo5\Desktop\MESAPP\PresentationNative_cor3.dll
+C:\Users\Ludo5\Desktop\MESAPP\vcruntime140_cor3.dll
+C:\Users\Ludo5\Desktop\MESAPP\wpfgfx_cor3.dll
+C:\Users\Ludo5\Desktop\MESAPP\apprentissage.exe

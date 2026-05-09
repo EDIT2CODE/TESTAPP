@@ -1,0 +1,60 @@
+﻿<UserControl x:Class="apprentissage.Views.ProfileView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:apprentissage.Views"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="935">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="0.25*"/>
+            <ColumnDefinition Width="2*"/>
+
+        </Grid.ColumnDefinitions>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top">
+            <TextBlock Text="Profile View" FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
+        </StackPanel>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="0">
+            <Label Content="Nom"></Label>
+            <TextBox Width="200" Margin="5" Text="{Binding Nom}"/>
+            <Label Content="Montant"></Label>
+            <TextBox Width="200" Margin="5" Text="{Binding Montant}"/>
+            <Label Content="Type"></Label>
+            <TextBox Width="200" Margin="5" Text="{Binding Type}"/>
+            <Button Content="Ajouter Revenu" Command="{Binding AjouterRevenuCommand}" Width="100" Margin="5"/>
+            <Button Content="Ajouter Dépense" Command="{Binding AjouterDepenseCommand}" Width="100" Margin="5"/>
+            <StackPanel HorizontalAlignment="Center">
+
+                <TextBlock Text="{Binding TotalRevenus, StringFormat='Total Revenus : {0} €'}" FontWeight="Black" Foreground="Green"/>
+                <TextBlock Text="{Binding TotalDepenses, StringFormat='Total Dépenses : {0} €'}" FontWeight="Black" Foreground="Red"/>
+                <TextBlock Text="{Binding Solde, StringFormat='Solde : {0} €'}" FontWeight="Black"/>
+
+            </StackPanel>
+        </StackPanel>
+        <StackPanel Grid.Column="1">
+            <ListView MaxHeight="400" Margin="0" Name="lvDepense" ItemsSource="{Binding Depense}">
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn Header="Nom" Width="80" DisplayMemberBinding="{Binding Nom}" />
+                        <GridViewColumn Header="Montant" Width="70" DisplayMemberBinding="{Binding Montant}" />
+                        <GridViewColumn Header="Type" Width="65" DisplayMemberBinding="{Binding Type}" />
+                    </GridView>
+                </ListView.View>
+            </ListView>
+        </StackPanel>
+        <StackPanel Grid.Column="3">
+            <ListView MaxHeight="400" Margin="0" x:Name="lvRevenu" ItemsSource="{Binding Revenu}">
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn Header="Nom" Width="80" DisplayMemberBinding="{Binding Nom}" />
+                        <GridViewColumn Header="Montant" Width="70" DisplayMemberBinding="{Binding Montant}" />
+                        <GridViewColumn Header="Type" Width="65" DisplayMemberBinding="{Binding Type}" />
+                    </GridView>
+                </ListView.View>
+            </ListView>
+        </StackPanel>
+    </Grid>
+</UserControl>
